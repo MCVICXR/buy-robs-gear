@@ -1,0 +1,123 @@
+/* !CSS */
+/* commence primary ignition */
+
+html {
+  font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* end primary ignition */
+
+/* start header */
+
+  /* start nav */
+
+  /*@media (min-width: 769px) {
+    .navbar {
+    border-radius: 0px;
+    }
+  }*/
+  .navbar {
+    border-radius: 0px !important;
+  }
+  .navbar-default {
+    background-color: #2b3990 !important;
+    border-color: #2b3990 !important
+  }
+  .nav-width {
+  width: 66.6666%;
+  margin: auto;
+  padding-top: 4%;
+  }
+  .handle {
+    color: #2b3990;
+    font-size: 2em;
+    padding: none;
+  }
+  .robert {
+    font-family: 'Kanit', sans-serif;
+    font-size: 1.5em !important;
+    color: #fff !important;
+  }
+  .icon-bar {
+    background-color: #fff !important;
+  }
+  .nav-link {
+    color: #fff !important;
+    font-family: 'Kanit', sans-serif;
+    font-size: 2em;
+  }
+  .nav-link:hover {
+    text-decoration: underline !important;
+  }
+  a {
+    font-size: 1em !important;
+    font-family: 'Didact Gothic', sans-serif;
+  }
+
+  /* end nav */
+
+/* end header */
+
+/* start content */
+
+h3 {
+  font-size: 2em !important;
+  font-family: 'Didact Gothic', sans-serif;
+  text-decoration: underline;
+}
+h4 {
+  font-size: 2em !important;
+  font-family: 'Didact Gothic', sans-serif;
+}
+p {
+  font-family: 'Kanit', sans-serif;
+  font-size: 1.5em;
+  color: #000000;
+}
+.content {
+  width: 66.6666%;
+  margin: auto;
+  padding-left: 15px;
+  padding-top: 15px;
+}
+.panel-width {
+  width: 98%;
+  vertical-align: left;
+}
+.project {
+  height: 75%;
+  width: 75%;
+  padding-top: 10px;
+  padding-left: 40%;
+}
+
+a:hover {
+  color: #2b3990;
+}
+img.item-pic {
+  width: stretch;
+  margin-bottom: 1em;
+}
+.btn-styles {
+  background-color: #2b3990;
+  color: #ffffff;
+}
+.btn:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
+
+/* end content */
+
+/* start footer */
+
+.sig {
+  width: 20%;
+  margin: auto;
+}
+
+/* end footer */
