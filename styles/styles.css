@@ -110,6 +110,9 @@ img.item-pic {
   color: #ffffff !important;
   text-decoration: underline !important;
 }
+.row-styles {
+  padding-top: 1.5em;
+}
 
 /* end content */
 
